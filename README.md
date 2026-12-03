@@ -4,7 +4,7 @@ I wanted to know how well LLMs read sentiment in Gulf Arabic, so I built a small
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/hard-cases-dark.png">
-  <img width="720" src="figures/hard-cases-light.png" alt="Line chart. All seven models score between 87.4% and 88.9% overall. On the 38 mixed or neutral reviews they range from 44.7% to 65.8%.">
+  <img src="figures/hard-cases-light.png" alt="Line chart. All seven models score between 87.4% and 88.9% overall. On the 38 mixed or neutral reviews they range from 44.7% to 65.8%.">
 </picture>
 
 ## Results
